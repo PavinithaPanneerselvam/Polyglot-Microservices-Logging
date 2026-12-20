@@ -1,0 +1,392 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A polyglot microservices centralized logging and monitoring platform using Fluent Bit, Grafana Loki and Grafana.">
+    <title>Polyglot Observability | Centralized Logging Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#home" class="logo">
+            <span class="logo-icon">P</span>
+            POLYGLOT<span class="logo-highlight"> OBSERVABILITY</span>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+            ☰
+        </button>
+
+        <nav id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#architecture">Architecture</a>
+            <a href="#services">Services</a>
+            <a href="#monitoring">Monitoring</a>
+            <a href="#technology">Technology</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <span class="eyebrow">MICROSERVICES · LOGGING · OBSERVABILITY</span>
+
+                <h1>
+                    One Platform.<br>
+                    <span>Three Languages.</span><br>
+                    Unified Logging.
+                </h1>
+
+                <p>
+                    A centralized logging and monitoring solution for a
+                    polyglot microservices architecture, bringing Java,
+                    Node.js and Python services together through a unified
+                    observability pipeline.
+                </p>
+
+                <div class="hero-buttons">
+                    <a href="#architecture" class="btn primary-btn">
+                        Explore Architecture →
+                    </a>
+                    <a href="#services" class="btn secondary-btn">
+                        Explore Services
+                    </a>
+                </div>
+
+                <div class="hero-stats">
+                    <div>
+                        <h3>03</h3>
+                        <p>Microservices</p>
+                    </div>
+                    <div>
+                        <h3>01</h3>
+                        <p>Centralized Pipeline</p>
+                    </div>
+                    <div>
+                        <h3>24/7</h3>
+                        <p>Monitoring Goal</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="visual-top">
+                        <span class="status-dot"></span>
+                        LOGGING PIPELINE
+                        <span class="live-label">ARCHITECTURE</span>
+                    </div>
+
+                    <div class="pipeline-node java-node">
+                        <span>☕</span>
+                        <div>
+                            <strong>Java Service</strong>
+                            <small>Spring Boot · 8081</small>
+                        </div>
+                    </div>
+
+                    <div class="pipeline-node node-node">
+                        <span>⬡</span>
+                        <div>
+                            <strong>Node.js Service</strong>
+                            <small>Express · 8082</small>
+                        </div>
+                    </div>
+
+                    <div class="pipeline-node python-node">
+                        <span>🐍</span>
+                        <div>
+                            <strong>Python Service</strong>
+                            <small>FastAPI · 8083</small>
+                        </div>
+                    </div>
+
+                    <div class="pipeline-arrow">↓</div>
+
+                    <div class="pipeline-node collector-node">
+                        <span>⚙</span>
+                        <div>
+                            <strong>Fluent Bit</strong>
+                            <small>Log Collection</small>
+                        </div>
+                    </div>
+
+                    <div class="pipeline-arrow">↓</div>
+
+                    <div class="pipeline-node loki-node">
+                        <span>◈</span>
+                        <div>
+                            <strong>Grafana Loki</strong>
+                            <small>Centralized Log Storage</small>
+                        </div>
+                    </div>
+
+                    <div class="pipeline-arrow">↓</div>
+
+                    <div class="pipeline-node grafana-node">
+                        <span>▥</span>
+                        <div>
+                            <strong>Grafana</strong>
+                            <small>Visualization & Alerting</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="architecture">
+            <div class="section-heading">
+                <span class="eyebrow">SYSTEM DESIGN</span>
+                <h2>System Architecture</h2>
+                <p>
+                    Three independent services generate structured logs.
+                    Fluent Bit collects container logs, Loki stores them,
+                    and Grafana provides centralized visibility.
+                </p>
+            </div>
+
+            <div class="architecture-flow">
+                <div class="architecture-card">
+                    <span class="card-icon">☕</span>
+                    <h3>Java</h3>
+                    <p>User Service</p>
+                    <small>Port 8081</small>
+                </div>
+
+                <div class="architecture-card">
+                    <span class="card-icon">⬡</span>
+                    <h3>Node.js</h3>
+                    <p>Order Service</p>
+                    <small>Port 8082</small>
+                </div>
+
+                <div class="architecture-card">
+                    <span class="card-icon">🐍</span>
+                    <h3>Python</h3>
+                    <p>Payment Service</p>
+                    <small>Port 8083</small>
+                </div>
+            </div>
+
+            <div class="flow-connector">↓ Container Logs ↓</div>
+
+            <div class="architecture-card central-card">
+                <span class="card-icon">⚙</span>
+                <h3>Fluent Bit</h3>
+                <p>Log Collection and Forwarding</p>
+            </div>
+
+            <div class="flow-connector">↓</div>
+
+            <div class="architecture-card central-card loki-card">
+                <span class="card-icon">◈</span>
+                <h3>Grafana Loki</h3>
+                <p>Centralized Log Storage and Querying</p>
+            </div>
+
+            <div class="flow-connector">↓</div>
+
+            <div class="architecture-card central-card grafana-card">
+                <span class="card-icon">▥</span>
+                <h3>Grafana</h3>
+                <p>Dashboards, Monitoring and Alert Rules</p>
+            </div>
+        </section>
+
+        <section class="section services-section" id="services">
+            <div class="section-heading">
+                <span class="eyebrow">POLYGLOT ENVIRONMENT</span>
+                <h2>Independent Services. Unified Visibility.</h2>
+                <p>
+                    Each service uses a different programming language,
+                    while following a common structured logging strategy.
+                </p>
+            </div>
+
+            <div class="service-grid">
+                <article class="service-card">
+                    <div class="service-icon">☕</div>
+                    <span class="service-tag">JAVA · 8081</span>
+                    <h3>User Service</h3>
+                    <p>
+                        A Spring Boot microservice that handles user
+                        endpoints and produces structured JSON logs.
+                    </p>
+                    <ul>
+                        <li>Spring Boot</li>
+                        <li>JSON logging with Logback</li>
+                        <li>Correlation ID filter</li>
+                    </ul>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">⬡</div>
+                    <span class="service-tag">NODE.JS · 8082</span>
+                    <h3>Order Service</h3>
+                    <p>
+                        An Express microservice that handles order
+                        endpoints and structured HTTP request logging.
+                    </p>
+                    <ul>
+                        <li>Node.js and Express</li>
+                        <li>Pino structured logging</li>
+                        <li>Correlation IDs and redaction</li>
+                    </ul>
+                </article>
+
+                <article class="service-card">
+                    <div class="service-icon">🐍</div>
+                    <span class="service-tag">PYTHON · 8083</span>
+                    <h3>Payment Service</h3>
+                    <p>
+                        A FastAPI microservice that handles payment
+                        endpoints and structured application logs.
+                    </p>
+                    <ul>
+                        <li>Python FastAPI</li>
+                        <li>JSON logging</li>
+                        <li>Correlation ID middleware</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
+        <section class="section monitoring-section" id="monitoring">
+            <div class="section-heading">
+                <span class="eyebrow">CENTRALIZED OBSERVABILITY</span>
+                <h2>Monitor Everything in One Place</h2>
+                <p>
+                    Search logs, investigate errors and monitor
+                    microservice activity through Grafana.
+                </p>
+            </div>
+
+            <div class="monitor-grid">
+                <div class="monitor-card">
+                    <span class="monitor-icon">⚙</span>
+                    <h3>Fluent Bit</h3>
+                    <p>
+                        Collects Docker container logs and forwards
+                        structured log data to Loki.
+                    </p>
+                </div>
+
+                <div class="monitor-card">
+                    <span class="monitor-icon">◈</span>
+                    <h3>Grafana Loki</h3>
+                    <p>
+                        Stores and indexes log metadata and makes
+                        log queries possible using LogQL.
+                    </p>
+                </div>
+
+                <div class="monitor-card">
+                    <span class="monitor-icon">▥</span>
+                    <h3>Grafana</h3>
+                    <p>
+                        Provides service log panels, error monitoring,
+                        log volume visualization and alert rules.
+                    </p>
+                </div>
+            </div>
+
+            <div class="dashboard-preview">
+                <div>
+                    <span class="eyebrow">MONITORING DASHBOARD</span>
+                    <h3>Polyglot Microservices Logging Dashboard</h3>
+                    <p>
+                        Six configured panels for service logs,
+                        error monitoring and log volume.
+                    </p>
+                    <ul>
+                        <li>Java, Node.js and Python service logs</li>
+                        <li>Error Logs – All Services</li>
+                        <li>Total Log Volume (Last 5 Minutes)</li>
+                        <li>Error Count by Service</li>
+                    </ul>
+                </div>
+                <div class="dashboard-symbol">▥</div>
+            </div>
+        </section>
+
+        <section class="section" id="technology">
+            <div class="section-heading">
+                <span class="eyebrow">TECHNOLOGY STACK</span>
+                <h2>Built With Modern Technologies</h2>
+                <p>
+                    A combination of application frameworks,
+                    containerization and observability tools.
+                </p>
+            </div>
+
+            <div class="technology-grid">
+                <div class="tech-item">Java <small>Spring Boot</small></div>
+                <div class="tech-item">Node.js <small>Express</small></div>
+                <div class="tech-item">Python <small>FastAPI</small></div>
+                <div class="tech-item">Docker <small>Containers</small></div>
+                <div class="tech-item">Fluent Bit <small>Log Collector</small></div>
+                <div class="tech-item">Loki <small>Log Storage</small></div>
+                <div class="tech-item">Grafana <small>Visualization</small></div>
+                <div class="tech-item">PowerShell <small>Environment</small></div>
+            </div>
+        </section>
+
+        <section class="section features-section">
+            <div class="section-heading">
+                <span class="eyebrow">KEY CAPABILITIES</span>
+                <h2>A Consistent Logging Strategy</h2>
+            </div>
+
+            <div class="feature-grid">
+                <div class="feature-card">
+                    <h3>Structured Logging</h3>
+                    <p>JSON-formatted application logs for consistent parsing.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Correlation IDs</h3>
+                    <p>Track individual HTTP requests through each service.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Sensitive Data Handling</h3>
+                    <p>Mask selected sensitive Node.js request headers and avoid logging secrets.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Error Monitoring</h3>
+                    <p>Grafana alert rules detect error log entries.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Log Retention</h3>
+                    <p>Configured seven-day Loki retention and Docker log rotation.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Centralized Search</h3>
+                    <p>Query logs from all three services through Loki.</p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-logo">POLYGLOT OBSERVABILITY</div>
+        <p>
+            Centralized Logging and Monitoring for a Polyglot
+            Microservices Architecture.
+        </p>
+        <p class="copyright">
+            Project Demonstration · Java · Node.js · Python · Grafana
+        </p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
